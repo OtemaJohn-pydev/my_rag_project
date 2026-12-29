@@ -1,0 +1,6 @@
+.env
+.venv
+.git
+app
+*.ipynb
+chroma_db
